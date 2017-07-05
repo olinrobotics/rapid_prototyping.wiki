@@ -2,7 +2,7 @@
 The Mark Two Markforged printer is used extensively by the robolab when a part is mission-critical and needs to be as strong as possible. Markforged prints are almost exclusively done in onyx, a material made of engineering nylon fused with chopped carbon fiber ([reference](https://markforged.com/blog/introducing-our-new-markforged-material-onyx/)). The printer also has the ability to print in reinforced nylon ([reference](https://markforged.com/materials/#nylon)). To use the printer, you need to be trained by a MarkForged Ninja. If you have a part to be printed and are not trained, ask a ninja to add it to the queue, and they will notify you upon completion.
 
 ## Information
-- **Ninjas**: Isaac Vandor, Connor Novak, Karl Moser
+- **Ninjas**: Isaac Vandor, Connor Novak, Carl Moser
 - **Name**: Markey McMarkForged
 - **Location**: AC226
 - **Materials**: Onyx, Nylon (ninja use only)
